@@ -1,0 +1,22 @@
+body {
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  margin: 0;
+  padding: 1rem;
+  line-height: 1.5;
+  background: #d5caca;
+  color: #2c2f23;
+}
+header {
+  background: #faefef;
+  padding: 1rem;
+  border-radius: 8px;
+  margin-bottom: 1rem;
+}
+nav a {
+  text-decoration: none;
+  margin-right: 0.5rem;
+  color: rgb(120, 137, 22);
+}
+main {
+  padding: 0.5rem 0;
+}
